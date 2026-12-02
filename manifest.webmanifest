@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "V/M Studio",
+  "short_name": "V/M",
+  "description": "Chỉnh văn bản thành hai kiểu chữ và lưu ảnh PNG.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100e15",
+  "theme_color": "#100e15",
+  "icons": [
+    { "src": "icons/vm-3d-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/vm-3d-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
